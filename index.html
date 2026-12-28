@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>kam.software</title>
+  <link rel="stylesheet" href="https://kam-uix.github.io/landing-page/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo"><svg class="lucide lucide-asterisk" width="26" height="26" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 6v12" />
+          <path d="M17.196 9 6.804 15" />
+          <path d="m6.804 9 10.392 6" />
+        </svg>kam.software</div>
+    </header>
+    <main>
+      <section class="hero">
+        <h1><span>Big ideas.</span><span>Right in your browser.</span></h1>
+        <p>Code, 3D and UI tools from kam.software.</p>
+        <div class="cta">
+          <a class="btn dark" href="https://github.com/kam-uix/landing-page" target="_blank" rel="noopener" data-mood="cheer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /> <path d="M9 18c-4.51 2-5-2-7-2" /></svg>GitHub</a>
+          <a id="new-badge" class="btn" href="https://www.kam.software" target="_blank" rel="noopener" data-mood="dance"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /> <path d="M2 12h20" /></svg>kam.software</a>
+          <a class="btn dark" href="https://www.instagram.com/kam.software/" target="_blank" rel="noopener" data-mood="like"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /> <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /> <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg>Instagram</a>
+        </div>
+      </section>
+      <section class="show" id="stage" aria-label="Robot playground">
+        <canvas id="c" aria-label="3D robot in a grey hoodie that follows your cursor"></canvas>
+        <button type="button" class="chip drag b-wave" data-anim="wave"><svg class="lucide lucide-hand" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2" /> <path d="M14 10V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v2" /> <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8" /> <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" /></svg>Wave</button>
+        <button type="button" class="chip drag b-dance" data-anim="dance"><svg class="lucide lucide-music" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V3a1 1 0 0 0-1.28-.96l-10 2.917a1 1 0 0 0-.72.96V19" /> <circle cx="18" cy="16" r="3" /> <circle cx="6" cy="19" r="3" /></svg>Dance</button>
+        <button type="button" class="chip drag b-jump" data-anim="jump"><svg class="lucide lucide-arrow-up-from-line" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 9-6-6-6 6" /> <path d="M12 3v14" /> <path d="M5 21h14" /></svg>Jump</button>
+        <button type="button" class="chip drag b-run" data-anim="run"><svg class="lucide lucide-wind" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.8 19.6A2 2 0 1 0 14 16H2" /> <path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" /> <path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg>Run</button>
+        <button type="button" class="chip drag b-sneak" data-anim="sneak"><svg class="lucide lucide-footprints" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-2.38C4 11.5 2.97 10.5 3 8c.03-2.72 1.49-6 4.5-6C9.37 2 10 3.8 10 5.5c0 3.11-2 5.66-2 8.68V16a2 2 0 1 1-4 0" /> <path d="M20 20v-2.38c0-2.12 1.03-3.12 1-5.62-.03-2.72-1.49-6-4.5-6C14.63 6 14 7.8 14 9.5c0 3.11 2 5.66 2 8.68V20a2 2 0 1 0 4 0" /> <path d="M16 17h4" /> <path d="M4 13h4" /></svg>Sneak</button>
+        <button type="button" class="chip drag b-dodgel" data-anim="dodgel"><svg class="lucide lucide-move-left" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 8-4 4 4 4" /> <path d="M2 12h20" /></svg>Dodge left</button>
+        <button type="button" class="chip drag b-straight" data-anim="straight"><svg class="lucide lucide-target" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /> <circle cx="12" cy="12" r="6" /> <circle cx="12" cy="12" r="2" /></svg>Straight</button>
+        <button type="button" class="chip drag b-hook" data-anim="hook"><svg class="lucide lucide-undo-2" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5" /> <path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11" /></svg>Hook</button>
+        <button type="button" class="chip drag b-upper" data-anim="upper"><svg class="lucide lucide-chevrons-up" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m17 11-5-5-5 5" /> <path d="m17 18-5-5-5 5" /></svg>Uppercut</button>
+        <button type="button" class="chip drag b-kick" data-anim="kick"><svg class="lucide lucide-flame" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /></svg>Kick</button>
+        <button type="button" class="chip drag b-crouch" data-anim="crouch"><svg class="lucide lucide-chevrons-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 6 5 5 5-5" /> <path d="m7 13 5 5 5-5" /></svg>Crouch</button>
+        <button type="button" class="chip drag b-dodger" data-anim="dodger"><svg class="lucide lucide-move-right" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 8 4 4-4 4" /> <path d="M2 12h20" /></svg>Dodge right</button>
+        <div class="code drag"><b class="tip-hover">Hover the buttons</b><b class="tip-tap">Tap the buttons</b>
+          <pre><em>const</em> robot = hero();
+robot.follow(cursor);
+robot.<strong id="call">idle</strong>();</pre>
+        </div>
+      </section>
+      <section class="steps" id="tools">
+        <div class="step" data-mood="wave"><i>01</i>
+          <div>
+            <h2>Library and editor</h2>
+            <p>Open a project, change the code, see it live.</p>
+          </div>
+        </div>
+        <div class="step" data-mood="wow"><i>02</i>
+          <div>
+            <h2>Meet KamAI</h2>
+            <p>Our own small AI that runs in your browser.</p>
+          </div>
+        </div>
+        <div class="step" data-mood="dance"><i>03</i>
+          <div>
+            <h2>Add some shine</h2>
+            <p>Drop-in CDN plugins, fully customisable.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer><span>MADE TO PLAY WITH</span><span>© 2026 KAM.SOFTWARE</span></footer>
+  </div>
+  <script src="https://kam.software/plugins/metal-fx.cdn.js"></script>
+  <script>
+    if (window.MetalFx) new MetalFx({
+            container: '#new-badge',
+            preset: 'chromatic',
+            theme: 'dark',
+            variant: 'button',
+            strength: 1,
+            background: 'transparent',
+            mask: function(ctx, w, h, dpr) {
+                const r = h / 2;
+                ctx.beginPath();
+                ctx.roundRect(0, 0, w, h, r);
+                ctx.fill();
+            }
+        });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js"></script>
+<script src="https://kam-uix.github.io/landing-page/rig.js"></script>
+<script src="https://kam-uix.github.io/landing-page/page.js"></script>
+<script src="https://kam-uix.github.io/landing-page/script.js"></script>
+</body>
+
+</html>
